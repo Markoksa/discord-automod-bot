@@ -1,0 +1,9 @@
+{
+  "banned_words": ["badword"],
+  "allowed_domains": ["github.com", "youtube.com"],
+  "block_invites": true,
+  "max_mentions": 5,
+  "spam_messages": 5,
+  "spam_window": 10.0,
+  "exempt_moderators": true
+}
